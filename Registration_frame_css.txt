@@ -1,0 +1,316 @@
+/* Registration Frame */
+
+position: relative;
+width: 9107px;
+height: 4667px;
+
+background: linear-gradient(180deg, #FEEC5D 37%, rgba(254, 229, 36, 0.9) 73%, rgba(255, 255, 255, 0.9) 87.02%), rgba(254, 229, 35, 0.8);
+
+
+/* csg pic 1 */
+
+position: absolute;
+width: 9107px;
+height: 4667px;
+left: 0px;
+top: 0px;
+
+background: url(csg pic.png);
+opacity: 0.1;
+
+
+/* Register frame box */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 6677px;
+height: 3204px;
+left: 1171px;
+top: 701px;
+
+background: linear-gradient(180deg, rgba(255, 255, 255, 0.8) 5%, #FCE95B 25%, #FFEA4A 50%, #FCE95B 75.48%, rgba(255, 255, 255, 0.8) 95%);
+border: 6px solid #000000;
+border-radius: 100px;
+
+
+/* Register button box */
+
+position: absolute;
+width: 868px;
+height: 301px;
+left: 6520px;
+top: 3331px;
+
+background: #E7D614;
+border: 3px solid #000000;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+border-radius: 80px;
+
+
+/* Register */
+
+position: absolute;
+width: 554px;
+height: 170px;
+left: 6677px;
+top: 3397px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 700;
+font-size: 130px;
+line-height: 158px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #FFFFFF;
+
+border: 1px solid #000000;
+
+
+/* confirm pass input box */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 2648px;
+height: 332px;
+left: 4798px;
+top: 2302px;
+
+background: #F5F5F5;
+border: 2px solid #000000;
+border-radius: 30px;
+
+
+/* Confirm Password * */
+
+position: absolute;
+width: 1161px;
+height: 146px;
+left: 4798px;
+top: 2119px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 500;
+font-size: 120px;
+line-height: 146px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #000000;
+
+
+
+/* Pass input box */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 2648px;
+height: 332px;
+left: 4798px;
+top: 1650px;
+
+background: #F5F5F5;
+border: 2px solid #000000;
+border-radius: 30px;
+
+
+/* Password * */
+
+position: absolute;
+width: 650px;
+height: 146px;
+left: 4798px;
+top: 1467px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 500;
+font-size: 120px;
+line-height: 146px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #000000;
+
+
+
+/* User input box */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 2648px;
+height: 332px;
+left: 1662px;
+top: 2954px;
+
+background: #F5F5F5;
+border: 2px solid #000000;
+border-radius: 30px;
+
+
+/* Username * */
+
+position: absolute;
+width: 693px;
+height: 146px;
+left: 1662px;
+top: 2771px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 500;
+font-size: 120px;
+line-height: 146px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #000000;
+
+
+
+/* Email input box */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 2648px;
+height: 332px;
+left: 1662px;
+top: 2302px;
+
+background: #F5F5F5;
+border: 2px solid #000000;
+border-radius: 30px;
+
+
+/* Email * */
+
+position: absolute;
+width: 414px;
+height: 146px;
+left: 1662px;
+top: 2119px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 500;
+font-size: 120px;
+line-height: 146px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #000000;
+
+
+
+/* Name input box */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 2648px;
+height: 332px;
+left: 1662px;
+top: 1650px;
+
+background: #F5F5F5;
+border: 2px solid #000000;
+border-radius: 30px;
+
+
+/* Full Name * */
+
+position: absolute;
+width: 684px;
+height: 146px;
+left: 1662px;
+top: 1467px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 500;
+font-size: 120px;
+line-height: 146px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #000000;
+
+
+
+/* CCE program logo v2 1 */
+
+position: absolute;
+width: 426px;
+height: 426px;
+left: 7152px;
+top: 861px;
+
+background: url(CCE program logo v2.png);
+
+
+/* csg logo 1 */
+
+position: absolute;
+width: 522px;
+height: 545px;
+left: 6571px;
+top: 801px;
+
+background: url(csg logo.png);
+
+
+/* Register an Account */
+
+position: absolute;
+width: 2069px;
+height: 244px;
+left: 1469px;
+top: 952px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 700;
+font-size: 200px;
+line-height: 244px;
+/* identical to box height */
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #000000;
+
+
+
+/* Already have an account? Login */
+
+position: absolute;
+width: 1594px;
+height: 150px;
+left: 4748px;
+top: 3407px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 100px;
+line-height: 150px;
+/* identical to box height */
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #000000;
+

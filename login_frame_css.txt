@@ -1,0 +1,322 @@
+/* Login Frame */
+
+position: relative;
+width: 9107px;
+height: 4667px;
+
+background: linear-gradient(180deg, #FEEC5D 36.54%, rgba(254, 229, 36, 0.9) 72.6%, rgba(255, 255, 255, 0.9) 89.42%), rgba(254, 229, 35, 0.8);
+/* Drop Shadow/300 */
+box-shadow: 0px 4px 4px -1px rgba(12, 12, 13, 0.1), 0px 4px 4px -1px rgba(12, 12, 13, 0.05);
+
+
+/* csg pic 1 */
+
+position: absolute;
+width: 9107px;
+height: 4667px;
+left: 0px;
+top: 0px;
+
+background: url(csg pic.png);
+opacity: 0.1;
+
+
+/* Login frame box */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 3208px;
+height: 3857px;
+left: 5400px;
+top: 405px;
+
+background: linear-gradient(180deg, rgba(255, 255, 255, 0.8) 21.63%, #FCE95B 42.31%, #F9EE9C 77.88%, #F5F5F5 92.31%);
+border: 6px solid #000000;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25), 0px 4px 4px rgba(0, 0, 0, 0.25), 0px 4px 4px rgba(0, 0, 0, 0.25), 0px 4px 4px rgba(0, 0, 0, 0.25), 0px 4px 4px rgba(0, 0, 0, 0.25), 0px 4px 4px rgba(0, 0, 0, 0.25), 0px 4px 4px rgba(0, 0, 0, 0.25), 0px 4px 4px rgba(0, 0, 0, 0.25);
+border-radius: 100px;
+
+
+/* Don’t have an account? Register now */
+
+position: absolute;
+width: 1878px;
+height: 114px;
+left: 6119px;
+top: 3707px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 500;
+font-size: 100px;
+line-height: 122px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #000000;
+
+
+
+/* Login button box */
+
+position: absolute;
+width: 2396px;
+height: 301px;
+left: 5806px;
+top: 3290px;
+
+background: #E7D614;
+border: 3px solid #000000;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+border-radius: 140px;
+
+
+/* Login */
+
+position: absolute;
+width: 401px;
+height: 170px;
+left: 6803px;
+top: 3376px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 700;
+font-size: 130px;
+line-height: 158px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #FFFFFF;
+
+border: 1px solid #000000;
+
+
+/* Forgot your password? */
+
+position: absolute;
+width: 1128px;
+height: 114px;
+left: 7204px;
+top: 2752px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 100px;
+line-height: 150px;
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: -0.017em;
+text-decoration-line: underline;
+
+color: #3457D7;
+
+
+
+/* Pass input box */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 2851px;
+height: 312px;
+left: 5578px;
+top: 2370px;
+
+background: #F5F5F5;
+border: 2px solid #000000;
+border-radius: 30px;
+
+
+/* Password */
+
+position: absolute;
+width: 616px;
+height: 135px;
+left: 5703px;
+top: 2458px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 500;
+font-size: 120px;
+line-height: 146px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #555555;
+
+opacity: 0.7;
+
+
+/* Outline/Status/Eye-closed */
+
+position: absolute;
+height: 186px;
+left: 89.03%;
+right: 8.93%;
+top: calc(50% - 186px/2 + 192.5px);
+
+opacity: 0.8;
+
+
+/* Icon */
+
+position: absolute;
+left: 9.38%;
+right: 9.38%;
+top: 13.54%;
+bottom: 13.54%;
+
+background: #000000;
+
+
+/* User input box */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 2851px;
+height: 332px;
+left: 5578px;
+top: 1891px;
+
+background: #F5F5F5;
+border: 2px solid #000000;
+border-radius: 30px;
+
+
+/* Username */
+
+position: absolute;
+width: 671px;
+height: 135px;
+left: 5703px;
+top: 1988px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 500;
+font-size: 120px;
+line-height: 146px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #555555;
+
+opacity: 0.7;
+
+
+/* University of Mindanao - College of Computing Education CSG */
+
+position: absolute;
+width: 2183px;
+height: 656px;
+left: 6373px;
+top: 642px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 800;
+font-size: 160px;
+line-height: 195px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #FDB90B;
+
+text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* csg logo 1 */
+
+position: absolute;
+width: 854px;
+height: 893px;
+left: 5519px;
+top: 512px;
+
+background: url(csg logo.png);
+
+
+/* CCE program logo v2 1 */
+
+position: absolute;
+width: 390px;
+height: 390px;
+left: 1968px;
+top: 4124px;
+
+background: url(CCE program logo v2.png);
+
+
+/* OSA logo v1 1 */
+
+position: absolute;
+width: 906px;
+height: 510px;
+left: 1062px;
+top: 4064px;
+
+background: url(OSA logo v1.png);
+
+
+/* UM logo v2 1 */
+
+position: absolute;
+width: 894px;
+height: 393px;
+left: 168px;
+top: 4144px;
+
+background: url(UM logo v2.png);
+
+
+/* The College of Computing Education maintains its reputation as one of the best computer schools in the region through its PACUCOA Level III accredited programs as well as being a certified Center of Development. The college is composed of highly qualified faculty members who are skilled and equipped with the updated skills in different fields of computer studies. The Computer Science and Information Technology program of the college is granted Center of Development (COD) status by CHED. It has forged collaborations with Apple, Google, Microsoft and IBM. Programs Bachelor of Science in Information Technology Bachelor of Science in Computer Science Bachelor of Science in Information Systems Bachelor of Library and Information Science Bachelor of Science in Entertainment and Multimedia Computing – Digital Animation Bachelor of Science in Entertainment and Multimedia Computing – Game Development Bachelor of Multimedia Arts */
+
+position: absolute;
+width: 4020px;
+height: 2440px;
+left: 553px;
+top: 1372px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 600;
+font-size: 100px;
+line-height: 122px;
+display: flex;
+align-items: center;
+text-align: justify;
+letter-spacing: 0.01em;
+
+color: #4D4B23;
+
+
+
+/* Welcome to College of Computing Education - College Student Government! */
+
+position: absolute;
+width: 4371px;
+height: 488px;
+left: 553px;
+top: 730px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 800;
+font-size: 200px;
+line-height: 244px;
+display: flex;
+align-items: center;
+letter-spacing: -0.017em;
+
+color: #503D0A;
+
